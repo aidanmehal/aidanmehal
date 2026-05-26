@@ -4,7 +4,7 @@ Building software with curiosity, speed, and a practical mindset.
 
 ## Snapshot
 
-- Computer Science senior at King's College PA
+- Computer Science Graduate King's College PA
 - Based in the United States
 - Software Engineer at the University of Pennsylvania
 
@@ -16,7 +16,7 @@ I enjoy turning ideas into working products and keeping projects clear, maintain
 
 - School: King's College PA
 - Major: Computer Science
-- Year: Senior
+- Year: Graduated
 
 ## Professional Experience
 
