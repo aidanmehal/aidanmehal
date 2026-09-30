@@ -10,7 +10,7 @@
 </p>
 
 <p align="center">
-  <a href="https://www.pennsieve.io/"><img alt="Pennsieve" src="https://img.shields.io/badge/Pennsieve-Research_Infrastructure-35B6E8?style=for-the-badge" /></a>
+  <a href="https://discover.pennsieve.io/"><img alt="Pennsieve" src="https://img.shields.io/badge/Pennsieve-Research_Infrastructure-35B6E8?style=for-the-badge" /></a>
   <a href="https://www.upenn.edu/"><img alt="University of Pennsylvania" src="https://img.shields.io/badge/UPenn-Master's_Candidate-990000?style=for-the-badge" /></a>
   <a href="https://github.com/aidanmehal/bark-detector"><img alt="Featured Rust project" src="https://img.shields.io/badge/Rust-bark--detector-CE422B?style=for-the-badge&logo=rust&logoColor=white" /></a>
 </p>
